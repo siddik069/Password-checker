@@ -40,7 +40,7 @@ Test only passwords you own or have **written permission** to assess. Scanning o
 
 ```bash
 git clone https://github.com/siam069/Password-checker.git
-cd passguard
+cd Password-checker
 chmod +x passguard.py
 python -m venv venv
 python3 passguard.py
