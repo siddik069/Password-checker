@@ -42,6 +42,7 @@ Test only passwords you own or have **written permission** to assess. Scanning o
 git clone https://github.com/siam069/Password-checker.git
 cd passguard
 python -m venv venv
+python3 passguard.py
 source venv/bin/activate        # Windows: venv\Scripts\activate
 ```
 
