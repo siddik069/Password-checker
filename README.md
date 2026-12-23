@@ -41,9 +41,10 @@ Test only passwords you own or have **written permission** to assess. Scanning o
 ```bash
 git clone https://github.com/siam069/Password-checker.git
 cd passguard
+chmod +x passguard.py
 python -m venv venv
 python3 passguard.py
-source venv/bin/activate        # Windows: venv\Scripts\activate
+                      # Windows: venv\Scripts\activate
 ```
 
 Needs Python 3.9+ (tested on 3.11, 3.12 and 3.13). No packages to install. Use a dark terminal at least **80 columns** wide with a monospace font (Cascadia Code, JetBrains Mono, Menlo).
